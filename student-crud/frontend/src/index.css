@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 24px; max-width: 640px; color: #1c2733; }
+input { padding: 9px; font-size: 15px; margin: 0 8px 8px 0; }
+button { padding: 8px 14px; font-size: 14px; margin-right: 6px; cursor: pointer; }
+ul { list-style: none; padding: 0; }
+li { display: flex; align-items: center; gap: 6px; padding: 8px 0; border-bottom: 1px solid #d5dde4; }
+li span { flex: 1; }
+.done { text-decoration: line-through; color: #5d6b78; }
+.error { color: #a61b1b; font-weight: bold; }
+.success { color: #17663a; font-weight: bold; }
